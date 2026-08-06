@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shibu Dagaura — BSc CSIT student at Hetauda City College and aspiring software developer. Curious, creative, and hardworking." />
+  <title>Shibu Dagaura | Aspiring Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="#top">Shibu<span>.</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#interests">Interests</a></li>
+        <li><a class="nav__cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <p class="hero__eyebrow">BSc CSIT Student · Hetauda, Nepal</p>
+        <h1 class="hero__name">Shibu Dagaura</h1>
+        <p class="hero__role">Aspiring Software Developer</p>
+        <p class="hero__intro">
+          Curious, creative, and hardworking — building programming fundamentals
+          and web skills as a 4th-semester CSIT student at Hetauda City College.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">View Projects</a>
+          <a class="btn btn--ghost" href="#about">About Me</a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__orbit">
+          <div class="hero__ring"></div>
+          <div class="hero__ring hero__ring--delay"></div>
+          <div class="hero__core">
+            <span>&lt;/&gt;</span>
+          </div>
+          <span class="hero__chip hero__chip--c">C</span>
+          <span class="hero__chip hero__chip--cpp">C++</span>
+          <span class="hero__chip hero__chip--js">JS</span>
+          <span class="hero__chip hero__chip--web">HTML</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section__inner">
+        <header class="section__header">
+          <p class="section__label">About Me</p>
+          <h2 class="section__title">Learning by building</h2>
+        </header>
+        <div class="about">
+          <div class="about__text">
+            <p>
+              I'm Shibu Dagaura, a BSc CSIT student at Hetauda City College.
+              I enjoy exploring how technology works and turning ideas into
+              simple, useful solutions.
+            </p>
+            <p>
+              Curiosity keeps me asking questions. Creativity helps me look at
+              problems differently. Hard work keeps me practicing — whether I'm
+              writing code, refining a concept, or learning something new.
+            </p>
+            <p>
+              My goal is to grow into a software developer by strengthening
+              programming fundamentals, web development skills, and the habit
+              of solving problems with care.
+            </p>
+          </div>
+          <ul class="traits">
+            <li class="trait">
+              <span class="trait__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 1 0 9 9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="18.5" cy="5.5" r="2.2" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <div>
+                <h3>Curious</h3>
+                <p>Eager to learn new tools, concepts, and ways of thinking.</p>
+              </div>
+            </li>
+            <li class="trait">
+              <span class="trait__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.2 5.4L20 9.2l-4 3.9.9 5.6L12 16.2 7.1 18.7l.9-5.6-4-3.9 5.8-.8L12 3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <h3>Creative</h3>
+                <p>Looking for fresh angles — in code and in business ideas.</p>
+              </div>
+            </li>
+            <li class="trait">
+              <span class="trait__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5m0 14h16M7 15l3-4 3 2 4-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <h3>Hardworking</h3>
+                <p>Steady practice and focus while building toward my goals.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="education">
+      <div class="section__inner">
+        <header class="section__header">
+          <p class="section__label">Education</p>
+          <h2 class="section__title">Where I'm growing</h2>
+          <p class="section__lead">
+            Building a foundation in computer science while exploring software development.
+          </p>
+        </header>
+        <article class="edu-card reveal">
+          <div class="edu-card__badge">Current</div>
+          <div class="edu-card__body">
+            <h3>BSc CSIT</h3>
+            <p class="edu-card__school">Hetauda City College</p>
+            <ul class="edu-card__meta">
+              <li>
+                <span>Semester</span>
+                <strong>4th Semester</strong>
+              </li>
+              <li>
+                <span>Location</span>
+                <strong>Hetauda, Nepal</strong>
+              </li>
+              <li>
+                <span>Focus</span>
+                <strong>Computer Science &amp; IT</strong>
+              </li>
+            </ul>
+            <p class="edu-card__note">
+              Ongoing studies in programming, problem-solving, and the skills
+              that support a path into software development.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section__inner">
+        <header class="section__header">
+          <p class="section__label">Skills</p>
+          <h2 class="section__title">What I'm working with</h2>
+          <p class="section__lead">
+            Honest fundamentals I'm practicing and strengthening — with room to grow.
+          </p>
+        </header>
+
+        <div class="skills-grid">
+          <div class="skill-panel reveal">
+            <h3>Programming Languages</h3>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-list__top">
+                  <span>C</span>
+                  <span class="skill-level">Learning</span>
+                </div>
+                <div class="skill-bar" role="presentation"><span style="--level: 70%"></span></div>
+              </li>
+              <li>
+                <div class="skill-list__top">
+                  <span>C++</span>
+                  <span class="skill-level">Learning</span>
+                </div>
+                <div class="skill-bar" role="presentation"><span style="--level: 65%"></span></div>
+              </li>
+              <li>
+                <div class="skill-list__top">
+                  <span>JavaScript</span>
+                  <span class="skill-level">Learning</span>
+                </div>
+                <div class="skill-bar" role="presentation"><span style="--level: 60%"></span></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-panel reveal">
+            <h3>Web Technologies</h3>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-list__top">
+                  <span>HTML</span>
+                  <span class="skill-level">Learning</span>
+                </div>
+                <div class="skill-bar" role="presentation"><span style="--level: 75%"></span></div>
+              </li>
+              <li>
+                <div class="skill-list__top">
+                  <span>CSS</span>
+                  <span class="skill-level">Learning</span>
+                </div>
+                <div class="skill-bar" role="presentation"><span style="--level: 70%"></span></div>
+              </li>
+            </ul>
+            <div class="skill-tags" aria-label="Web skill tags">
+              <span>Semantic markup</span>
+              <span>Responsive layout</span>
+              <span>Visual design basics</span>
+            </div>
+          </div>
+
+          <div class="skill-panel reveal">
+            <h3>Soft Skills</h3>
+            <ul class="soft-skills">
+              <li>
+                <span class="soft-skills__dot"></span>
+                <div>
+                  <strong>Teamwork</strong>
+                  <p>Collaborating and contributing in group settings.</p>
+                </div>
+              </li>
+              <li>
+                <span class="soft-skills__dot"></span>
+                <div>
+                  <strong>Problem-solving</strong>
+                  <p>Breaking challenges into clearer, workable steps.</p>
+                </div>
+              </li>
+              <li>
+                <span class="soft-skills__dot"></span>
+                <div>
+                  <strong>Communication</strong>
+                  <p>Sharing ideas simply and listening carefully.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="projects">
+      <div class="section__inner">
+        <header class="section__header">
+          <p class="section__label">Projects</p>
+          <h2 class="section__title">Ideas in motion</h2>
+          <p class="section__lead">
+            Featured work so far — more software projects will land here as I build them.
+          </p>
+        </header>
+
+        <article class="project project--featured reveal">
+          <div class="project__media" aria-hidden="true">
+            <div class="pitcher-art">
+              <div class="pitcher-art__bottle">
+                <div class="pitcher-art__cap"></div>
+                <div class="pitcher-art__body">
+                  <span class="pitcher-art__ad">YOUR BRAND</span>
+                  <span class="pitcher-art__wave"></span>
+                </div>
+              </div>
+              <div class="pitcher-art__glow"></div>
+            </div>
+          </div>
+          <div class="project__content">
+            <div class="project__meta">
+              <span class="project__tag">Featured</span>
+              <span class="project__category">Entrepreneurship · Advertising · Business Concept</span>
+            </div>
+            <h3>The Pitcher</h3>
+            <p>
+              An advertising-based water bottle business concept. Ads are
+              published directly on water bottles, so sponsors can promote
+              their brands through a product people use every day.
+            </p>
+            <p>
+              The model aims to generate revenue through sponsorships and
+              advertising partnerships — combining a physical product with
+              brand visibility.
+            </p>
+            <ul class="project__highlights">
+              <li>Creative product + advertising concept</li>
+              <li>Sponsorship-driven business thinking</li>
+              <li>Shows entrepreneurial problem-solving</li>
+            </ul>
+          </div>
+        </article>
+
+        <div class="project-placeholder reveal">
+          <h3>More projects coming soon</h3>
+          <p>
+            This space is ready for software projects, GitHub work, and new
+            experiments as I continue learning and building.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="interests">
+      <div class="section__inner">
+        <header class="section__header">
+          <p class="section__label">Hobbies &amp; Interests</p>
+          <h2 class="section__title">Beyond the screen</h2>
+          <p class="section__lead">
+            A few things that keep life balanced and imagination active.
+          </p>
+        </header>
+        <ul class="interests">
+          <li class="interest reveal">
+            <span class="interest__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="18" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M9 17v2m6-2v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Gaming</h3>
+            <p>Strategy, focus, and friendly competition.</p>
+          </li>
+          <li class="interest reveal">
+            <span class="interest__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5v17M3.5 12h17M5.5 6.5c2.5 2 5 2.5 6.5 2.5S16 8.5 18.5 6.5M5.5 17.5c2.5-2 5-2.5 6.5-2.5s4 .5 6.5 2.5" stroke="currentColor" stroke-width="1.4"/></svg>
+            </span>
+            <h3>Sports</h3>
+            <p>Staying active and building teamwork off the court.</p>
+          </li>
+          <li class="interest reveal">
+            <span class="interest__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M9 18V6l12-2v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="18" r="2.5" stroke="currentColor" stroke-width="1.6"/><circle cx="19" cy="16" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Singing</h3>
+            <p>Creativity and expression beyond code.</p>
+          </li>
+          <li class="interest reveal">
+            <span class="interest__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 4h10a2 2 0 0 1 2 2v14l-7-3-7 3V6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M17 6h2a2 2 0 0 1 2 2v12l-4-1.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Reading</h3>
+            <p>Stories and ideas that expand how I think.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="section__inner">
+        <header class="section__header section__header--center">
+          <p class="section__label">Contact</p>
+          <h2 class="section__title">Let's connect later</h2>
+          <p class="section__lead">
+            Personal contact details, social links, and a resume will appear here
+            once they're ready. For now, this portfolio is the best place to
+            learn about my background and work.
+          </p>
+        </header>
+        <div class="contact-panel reveal">
+          <p class="contact-panel__note">Coming soon</p>
+          <ul class="contact-slots">
+            <li>Email</li>
+            <li>GitHub</li>
+            <li>LinkedIn</li>
+            <li>Resume / CV</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>&copy; <span id="year"></span> Shibu Dagaura. Built as a student portfolio.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
